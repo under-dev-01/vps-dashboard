@@ -8,7 +8,7 @@ import {
   ArrowLeft, X, Play
 } from 'lucide-react'
 
-const API_URL = 'http://82.25.112.179:3003/api'
+const API_URL = '/api/proxy?path='
 
 export default function VPSDashboard() {
   const [metrics, setMetrics] = useState<any>(null)
